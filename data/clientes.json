@@ -1,0 +1,23 @@
+[
+  {
+    "idCliente": 1,
+    "nombre": "Juan Perez",
+    "telefono": "809-555-1234",
+    "email": "juan@gmail.com",
+    "edad": 25
+  },
+  {
+    "idCliente": 2,
+    "nombre": "Maria Gonzalez",
+    "telefono": "829-555-5678",
+    "email": "maria@gmail.com",
+    "edad": 8
+  },
+  {
+    "idCliente": 3,
+    "nombre": "Pedro Ramirez",
+    "telefono": "849-555-9012",
+    "email": "pedro@gmail.com",
+    "edad": 65
+  }
+]

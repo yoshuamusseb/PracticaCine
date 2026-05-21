@@ -1,0 +1,62 @@
+=== CONTEXTO DEL PROYECTO: SISTEMA DE CINE (Cine Uniromana) ===
+
+Este archivo contiene el contexto del proyecto y toda la información relevante para facilitar el mantenimiento y la continuidad del desarrollo.
+
+1. DESCRIPCIÓN GENERAL
+El Sistema de Cine es una aplicación de escritorio desarrollada en Java que gestiona las operaciones de un cine. Permite la administración de películas (cartelera), salas, funciones (horarios), venta de boletos con selección de asientos, reportes de ventas y estadísticas, y gestión de clientes.
+
+2. ARQUITECTURA Y ESTRUCTURA DE ARCHIVOS
+El proyecto sigue una estructura orientada a objetos dividida en los siguientes paquetes principales dentro de 'src':
+- models/: Clases de datos que representan las entidades del negocio:
+  * Persona: Clase base para usuarios del sistema.
+  * Administrador: Hereda de Persona; tiene acceso completo a todos los módulos.
+  * Cajero: Hereda de Persona; tiene acceso limitado (cartelera, ver funciones y venta de boletos).
+  * Cliente: Información de clientes registrados.
+  * Pelicula: Atributos de una película (ID, título, sinopsis, duración, idioma, género, clasificación, director, activa).
+  * Sala: Atributos de una sala de cine (ID, nombre, filas, columnas, tipo: 2D/3D/Dolby, matriz de asientos).
+  * Asiento: Fila, columna, código (ej: A1, B3) y estado (libre/ocupado/bloqueado).
+  * Funcion: Una proyección programada de una película en una sala específica con fecha, hora y su mapa de asientos correspondiente.
+  * Boleto: Representa una venta (ID, función, asiento, cliente, categoría: Niño/Adulto/Mayor, precio cobrado, fecha de compra).
+
+- services/: Clases que manejan la lógica de negocio y persistencia:
+  * LoginService: Autenticación de usuarios.
+  * CarteleraService: Altas, bajas, modificaciones y consultas de películas.
+  * SalaService: Gestión de salas.
+  * FuncionService: Programación de funciones, validando que no haya traslapes de horarios en la misma sala.
+  * VentaService: Lógica para vender boletos, generar mapas visuales de asientos y facturar tickets.
+  * ReporteService: Generación de reportes generales e ingresos por película.
+  * ClienteService: Gestión del padrón de clientes.
+
+- utils/: Herramientas de soporte:
+  * JsonHelper: Serializa y deserializa listas de objetos en formato JSON usando la librería Gson.
+  * Validador: Validaciones para textos, números, fechas (dd/MM/yyyy) y horas (HH:mm).
+  * UsuariosData: Datos iniciales de usuarios si no existen.
+  * CineException: Excepción personalizada para errores del negocio de cine.
+
+- gui/: Interfaz gráfica basada en Java Swing:
+  * VentanaLogin: Pantalla de inicio de sesión.
+  * VentanaPrincipal: Contenedor principal con pestañas/paneles según el rol del usuario.
+  * PanelVentas, PanelCartelera, PanelReportes, PanelFunciones, PanelSalas, PanelClientes: Paneles específicos para cada módulo.
+
+- Main.java: Punto de entrada de la aplicación. Permite ejecutar el sistema en modo consola (interactivo) o iniciar la interfaz gráfica (Swing).
+
+3. PERSISTENCIA DE DATOS
+La base de datos del sistema está compuesta por archivos JSON ubicados en la carpeta 'data/':
+- data/usuarios.json: Credenciales y roles.
+- data/peliculas.json: Listado de películas.
+- data/salas.json: Distribución y tipos de salas.
+- data/funciones.json: Funciones planificadas con sus mapas de asientos.
+- data/boletos.json: Historial de boletos vendidos.
+- data/clientes.json: Padrón de clientes registrados.
+
+4. DEPENDENCIAS
+- Gson (gson-2.10.1.jar): Ubicado en la carpeta 'libs/'. Se utiliza para la lectura y escritura de la base de datos JSON.
+
+5. EJECUCIÓN DEL PROYECTO
+Se cuenta con scripts automáticos para compilar y ejecutar:
+- ejecutar.sh: Script de Bash para entornos Unix/macOS.
+- ejecutar.bat: Script de procesamiento por lotes para Windows (compila si 'out/' no existe y arranca la aplicación).
+
+Credenciales de prueba por defecto:
+- Administrador: usuario: admin  / contraseña: admin
+- Cajero:        usuario: cajero1 / contraseña: 1234

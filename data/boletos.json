@@ -1,0 +1,102 @@
+[
+  {
+    "idBoleto": 1,
+    "idFuncion": 2,
+    "idCliente": 0,
+    "asiento": "B4",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 2,
+    "idFuncion": 2,
+    "idCliente": 0,
+    "asiento": "A5",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 3,
+    "idFuncion": 2,
+    "idCliente": 0,
+    "asiento": "B7",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 4,
+    "idFuncion": 2,
+    "idCliente": 0,
+    "asiento": "B6",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 5,
+    "idFuncion": 2,
+    "idCliente": 0,
+    "asiento": "B8",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 6,
+    "idFuncion": 2,
+    "idCliente": 0,
+    "asiento": "A8",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 7,
+    "idFuncion": 1,
+    "idCliente": 0,
+    "asiento": "E8",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 8,
+    "idFuncion": 1,
+    "idCliente": 0,
+    "asiento": "D8",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "juan"
+  },
+  {
+    "idBoleto": 9,
+    "idFuncion": 2,
+    "idCliente": 0,
+    "asiento": "B3",
+    "categoria": "Nino",
+    "precio": 75.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "George"
+  },
+  {
+    "idBoleto": 10,
+    "idFuncion": 1,
+    "idCliente": 0,
+    "asiento": "B5",
+    "categoria": "Adulto",
+    "precio": 125.0,
+    "fechaVenta": "20/05/2026",
+    "nombreCliente": "George"
+  }
+]

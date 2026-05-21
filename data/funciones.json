@@ -1,0 +1,38 @@
+[
+  {
+    "idFuncion": 1,
+    "idPelicula": 1,
+    "idSala": 1,
+    "fecha": "20/05/2026",
+    "hora": "17:00",
+    "asientosOcupados": [
+      "E8",
+      "D8",
+      "B5"
+    ]
+  },
+  {
+    "idFuncion": 2,
+    "idPelicula": 1,
+    "idSala": 1,
+    "fecha": "20/05/2026",
+    "hora": "20:00",
+    "asientosOcupados": [
+      "B4",
+      "A5",
+      "B7",
+      "B6",
+      "B8",
+      "A8",
+      "B3"
+    ]
+  },
+  {
+    "idFuncion": 3,
+    "idPelicula": 4,
+    "idSala": 2,
+    "fecha": "20/05/2026",
+    "hora": "19:00",
+    "asientosOcupados": []
+  }
+]

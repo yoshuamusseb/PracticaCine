@@ -1,0 +1,27 @@
+{
+  "administradores": [
+    {
+      "idPersona": 100,
+      "nombre": "Yoshua Perez",
+      "usuario": "admin",
+      "contrasena": "admin",
+      "nivelAcceso": "Total"
+    }
+  ],
+  "cajeros": [
+    {
+      "idPersona": 1,
+      "nombre": "Maria Fernanda",
+      "usuario": "cajero1",
+      "contrasena": "1234",
+      "turno": "Tarde"
+    },
+    {
+      "idPersona": 2,
+      "nombre": "Genesis Gabriela",
+      "usuario": "cajero2",
+      "contrasena": "1234",
+      "turno": "Noche"
+    }
+  ]
+}

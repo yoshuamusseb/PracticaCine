@@ -1,0 +1,35 @@
+[
+  {
+    "idPelicula": 3,
+    "titulo": "Toy Story 4",
+    "sinopsis": "Woody y sus amigos van de aventura en una feria.",
+    "duracion": 100,
+    "idioma": "Doblada",
+    "genero": "Infantil",
+    "clasificacion": "G",
+    "director": "Josh Cooley",
+    "activa": true
+  },
+  {
+    "idPelicula": 4,
+    "titulo": "Avengers Endgame",
+    "sinopsis": "Los Vengadores se reunen para revertir las acciones de Thanos.",
+    "duracion": 181,
+    "idioma": "Subtitulada",
+    "genero": "Accion",
+    "clasificacion": "PG-13",
+    "director": "Anthony Russo",
+    "activa": true
+  },
+  {
+    "idPelicula": 1,
+    "titulo": "asd",
+    "sinopsis": "asd",
+    "duracion": 34,
+    "idioma": "asd",
+    "genero": "asd",
+    "clasificacion": "asd",
+    "director": "asd",
+    "activa": true
+  }
+]
